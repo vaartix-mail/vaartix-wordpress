@@ -1,6 +1,6 @@
 # Vaartix for WordPress
 
-[![Release](https://img.shields.io/github/v/release/vaartix-mail/vaartix-wordpress)](https://github.com/vaartix-mail/vaartix-wordpress/releases/latest) [![CI](https://github.com/vaartix-mail/vaartix-wordpress/actions/workflows/ci.yml/badge.svg)](https://github.com/vaartix-mail/vaartix-wordpress/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/vaartix-mail/vaartix-wordpress)](https://github.com/vaartix-mail/vaartix-wordpress/releases/latest) [![CI](https://github.com/vaartix-mail/vaartix-wordpress/actions/workflows/ci.yml/badge.svg)](https://github.com/vaartix-mail/vaartix-wordpress/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://github.com/vaartix-mail/vaartix-wordpress/blob/main/LICENSE)
 
 Send all WordPress email (contact forms, WooCommerce, password resets) through the
 [Vaartix](https://vaartix.com) transactional email API. Data stored in India.
